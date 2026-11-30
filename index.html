@@ -1,0 +1,149 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blooming Letter 🌷</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+
+        <h1>For Someone Special 🌷</h1>
+        <p class="subtitle">
+            Sebuah bunga dan surat kecil untuk seseorang yang istimewa.
+        </p>
+
+        <!-- FORM SURAT -->
+        <div class="form-box" id="formBox">
+
+            <h2>Buat Suratmu 💌</h2>
+
+            <label>Dari siapa?</label>
+            <input type="text" id="sender" placeholder="Nama pengirim">
+
+            <label>Untuk siapa?</label>
+            <input type="text" id="receiver" placeholder="Nama penerima">
+
+            <label>Isi surat</label>
+            <textarea id="message" placeholder="Tuliskan isi suratmu di sini..."></textarea>
+
+            <button id="createBtn">Buat Surat 🌸</button>
+
+        </div>
+
+        <!-- BUKET BUNGA -->
+        <div class="gift-area" id="giftArea">
+
+            <div class="bouquet">
+
+                <div class="flower flower-one">
+                    <div class="flower-head">
+                        <i></i><i></i><i></i><i></i>
+                        <i></i><i></i><i></i><i></i>
+                        <span></span>
+                    </div>
+                </div>
+
+                <div class="flower flower-two">
+                    <div class="flower-head">
+                        <i></i><i></i><i></i><i></i>
+                        <i></i><i></i><i></i><i></i>
+                        <span></span>
+                    </div>
+                </div>
+
+                <div class="flower flower-three">
+                    <div class="flower-head">
+                        <i></i><i></i><i></i><i></i>
+                        <i></i><i></i><i></i><i></i>
+                        <span></span>
+                    </div>
+                </div>
+
+                <div class="flower flower-four">
+                    <div class="flower-head">
+                        <i></i><i></i><i></i><i></i>
+                        <i></i><i></i><i></i><i></i>
+                        <span></span>
+                    </div>
+                </div>
+
+                <div class="flower flower-five">
+                    <div class="flower-head">
+                        <i></i><i></i><i></i><i></i>
+                        <i></i><i></i><i></i><i></i>
+                        <span></span>
+                    </div>
+                </div>
+
+                <div class="stems"></div>
+                <div class="wrapper"></div>
+                <div class="ribbon"></div>
+
+            </div>
+
+            <p class="flower-caption">
+                A little bouquet, just for you ♡
+            </p>
+
+            <!-- AMPLOP -->
+            <div class="envelope-area">
+
+                <div class="envelope" id="envelope">
+
+                    <div class="letter" id="letter">
+                        <h3>Dear <span id="letterReceiver">Someone</span> ♡</h3>
+
+                        <p class="letter-from">
+                            From: <span id="letterSender"></span>
+                        </p>
+
+                        <p id="letterMessage"></p>
+
+                        <p class="ending">With love ♡</p>
+                    </div>
+
+                    <div class="envelope-back"></div>
+                    <div class="envelope-front"></div>
+                    <div class="envelope-flap"></div>
+                    <div class="heart">♥</div>
+
+                </div>
+
+                <p class="open-text" id="openText">
+                    Klik amplop untuk membuka surat 💌
+                </p>
+
+            </div>
+
+            <!-- TOMBOL BAGIKAN -->
+            <div class="share-area" id="shareArea">
+
+                <button id="copyBtn">Salin Link 🔗</button>
+
+                <button id="whatsappBtn" class="wa-btn">
+                    Bagikan WhatsApp
+                </button>
+
+                <button id="resetBtn" class="reset-btn">
+                    Buat Surat Baru
+                </button>
+
+                <p id="status"></p>
+
+            </div>
+
+        </div>
+
+        <footer>
+            Made with love ♡ blomm & letter by.viyantri
+        </footer>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

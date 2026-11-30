@@ -1,0 +1,457 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Georgia, serif;
+    background: linear-gradient(135deg, #fff0f5, #ffe4ec, #fff7f0);
+    min-height: 100vh;
+    color: #754b5c;
+}
+
+.container {
+    width: 100%;
+    max-width: 650px;
+    margin: auto;
+    padding: 35px 20px;
+    text-align: center;
+}
+
+h1 {
+    color: #c45b83;
+    font-size: 32px;
+    margin-bottom: 12px;
+}
+
+.subtitle {
+    font-size: 14px;
+    margin-bottom: 30px;
+    line-height: 1.6;
+}
+
+.form-box {
+    background: white;
+    padding: 25px;
+    border-radius: 20px;
+    box-shadow: 0 8px 25px #d88da522;
+    text-align: left;
+    margin-bottom: 30px;
+}
+
+.form-box h2 {
+    text-align: center;
+    color: #c45b83;
+    margin-bottom: 20px;
+}
+
+label {
+    display: block;
+    margin: 14px 0 7px;
+}
+
+input, textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #efbfd0;
+    border-radius: 10px;
+    outline: none;
+    font-family: inherit;
+    font-size: 14px;
+}
+
+textarea {
+    min-height: 120px;
+    resize: vertical;
+}
+
+input:focus, textarea:focus {
+    border-color: #d76c96;
+}
+
+button {
+    border: none;
+    padding: 13px 20px;
+    border-radius: 25px;
+    background: #d76c96;
+    color: white;
+    cursor: pointer;
+    font-size: 14px;
+    margin-top: 15px;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #b94e7b;
+    transform: translateY(-2px);
+}
+
+#createBtn {
+    width: 100%;
+}
+
+/* AREA BUKET */
+
+.gift-area {
+    display: none;
+    padding-top: 20px;
+}
+
+.bouquet {
+    position: relative;
+    width: 280px;
+    height: 260px;
+    margin: 10px auto;
+    animation: bouquetEnter 1s ease both;
+}
+
+@keyframes bouquetEnter {
+    from {
+        opacity: 0;
+        transform: translateY(50px) scale(.6);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+    }
+}
+
+/* BUNGA */
+
+.flower {
+    position: absolute;
+    width: 70px;
+    height: 90px;
+    z-index: 2;
+}
+
+.flower-one {
+    top: 20px;
+    left: 105px;
+}
+
+.flower-two {
+    top: 65px;
+    left: 30px;
+}
+
+.flower-three {
+    top: 65px;
+    right: 30px;
+}
+
+.flower-four {
+    top: 100px;
+    left: 85px;
+}
+
+.flower-five {
+    top: 100px;
+    right: 85px;
+}
+
+.flower-head {
+    position: relative;
+    width: 60px;
+    height: 60px;
+    margin: auto;
+    transform: scale(0);
+    animation: bloom 1s ease-out forwards;
+}
+
+.flower-two .flower-head {
+    animation-delay: .2s;
+}
+
+.flower-three .flower-head {
+    animation-delay: .4s;
+}
+
+.flower-four .flower-head {
+    animation-delay: .6s;
+}
+
+.flower-five .flower-head {
+    animation-delay: .8s;
+}
+
+@keyframes bloom {
+    0% {
+        transform: scale(0) rotate(-30deg);
+    }
+    70% {
+        transform: scale(1.2) rotate(10deg);
+    }
+    100% {
+        transform: scale(1) rotate(0);
+    }
+}
+
+.flower-head i {
+    position: absolute;
+    width: 23px;
+    height: 33px;
+    left: 19px;
+    top: 0;
+    border-radius: 50%;
+    background: #f48db2;
+    transform-origin: 50% 30px;
+}
+
+.flower-head i:nth-child(2) { transform: rotate(45deg); }
+.flower-head i:nth-child(3) { transform: rotate(90deg); }
+.flower-head i:nth-child(4) { transform: rotate(135deg); }
+.flower-head i:nth-child(5) { transform: rotate(180deg); }
+.flower-head i:nth-child(6) { transform: rotate(225deg); }
+.flower-head i:nth-child(7) { transform: rotate(270deg); }
+.flower-head i:nth-child(8) { transform: rotate(315deg); }
+
+.flower-head span {
+    position: absolute;
+    width: 20px;
+    height: 20px;
+    background: #ffd66b;
+    border-radius: 50%;
+    top: 20px;
+    left: 20px;
+    z-index: 3;
+}
+
+.flower-two .flower-head i,
+.flower-four .flower-head i {
+    background: #f7b1c9;
+}
+
+.flower-three .flower-head i {
+    background: #e9a4d3;
+}
+
+.flower-five .flower-head i {
+    background: #fff0a6;
+}
+
+/* TANGKAI DAN PEMBUNGKUS */
+
+.stems {
+    position: absolute;
+    width: 5px;
+    height: 115px;
+    background: #659b68;
+    top: 105px;
+    left: 138px;
+    transform: rotate(-4deg);
+    box-shadow:
+        -24px 5px 0 #659b68,
+        24px 5px 0 #659b68,
+        -48px -2px 0 #659b68,
+        48px -2px 0 #659b68;
+}
+
+.wrapper {
+    position: absolute;
+    bottom: 5px;
+    left: 65px;
+    width: 150px;
+    height: 110px;
+    background: linear-gradient(135deg, #f6c7d6, #e9a5bc);
+    clip-path: polygon(0 0, 100% 0, 70% 100%, 30% 100%);
+    z-index: 3;
+}
+
+.ribbon {
+    position: absolute;
+    bottom: 30px;
+    left: 112px;
+    width: 55px;
+    height: 18px;
+    border-radius: 50%;
+    background: #bd6689;
+    z-index: 4;
+}
+
+.flower-caption {
+    color: #c45b83;
+    margin: 5px 0 25px;
+    font-style: italic;
+}
+
+/* AMPLOP */
+
+.envelope-area {
+    margin: 30px auto;
+    perspective: 1000px;
+}
+
+.envelope {
+    position: relative;
+    width: 250px;
+    height: 165px;
+    margin: 65px auto 15px;
+    cursor: pointer;
+    transform-style: preserve-3d;
+}
+
+.envelope-back {
+    position: absolute;
+    inset: 0;
+    background: #eeb2c6;
+    border-radius: 8px;
+}
+
+.envelope-front {
+    position: absolute;
+    inset: 0;
+    background: #f8cbd9;
+    clip-path: polygon(0 0, 50% 60%, 100% 0, 100% 100%, 0 100%);
+    z-index: 3;
+}
+
+.envelope-flap {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 90px;
+    background: #d987a5;
+    clip-path: polygon(0 0, 100% 0, 50% 100%);
+    transform-origin: top;
+    transition: transform .8s ease;
+    z-index: 5;
+}
+
+.heart {
+    position: absolute;
+    top: 65px;
+    left: 50%;
+    transform: translateX(-50%);
+    color: #fff;
+    font-size: 27px;
+    z-index: 6;
+    transition: opacity .3s;
+}
+
+/* SURAT */
+
+.letter {
+    position: absolute;
+    bottom: 10px;
+    left: 12px;
+    width: 226px;
+    min-height: 220px;
+    background: #fffdf8;
+    padding: 20px 15px;
+    border-radius: 8px;
+    text-align: left;
+    z-index: 2;
+    transition: transform 1s ease;
+    box-shadow: 0 2px 10px #00000012;
+    font-size: 13px;
+    line-height: 1.6;
+    overflow-wrap: anywhere;
+}
+
+.letter h3 {
+    color: #c45b83;
+    margin-bottom: 10px;
+    text-align: center;
+}
+
+.letter-from {
+    color: #a65c7b;
+    font-size: 12px;
+    margin-bottom: 10px;
+}
+
+.ending {
+    text-align: right;
+    color: #c45b83;
+    margin-top: 15px;
+    font-style: italic;
+}
+
+.envelope.open .envelope-flap {
+    transform: rotateX(180deg);
+    z-index: 1;
+}
+
+.envelope.open .letter {
+    transform: translateY(-180px);
+    transition-delay: .4s;
+    z-index: 4;
+}
+
+.envelope.open .heart {
+    opacity: 0;
+}
+
+.open-text {
+    font-size: 13px;
+    color: #b45a7e;
+}
+
+/* BAGIKAN */
+
+.share-area {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 5px;
+    margin-top: 30px;
+}
+
+.wa-btn {
+    background: #25a55b;
+}
+
+.wa-btn:hover {
+    background: #168448;
+}
+
+.reset-btn {
+    background: #a58b9b;
+}
+
+#status {
+    width: 100%;
+    font-size: 13px;
+    margin-top: 10px;
+}
+
+footer {
+    margin-top: 45px;
+    font-size: 12px;
+    color: #bd8198;
+}
+
+@media (max-width: 450px) {
+    h1 {
+        font-size: 26px;
+    }
+
+    .container {
+        padding: 25px 15px;
+    }
+
+    .bouquet {
+        transform: scale(.9);
+        transform-origin: top center;
+        margin-bottom: -20px;
+    }
+
+    .envelope {
+        width: 230px;
+    }
+
+    .letter {
+        width: 206px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after {
+        animation-duration: .01ms !important;
+        transition-duration: .01ms !important;
+    }
+}
